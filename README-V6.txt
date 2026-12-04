@@ -1,0 +1,1 @@
+Release 06: adaptive comparable valuation. Same variety/treatment/phenomenon and market/channel; same origin prioritized, wider weights permitted. Per-record sourced adjustments; no invented premiums. Theoretical fallback retained. Deploy ZIP to Cloudflare Pages. Back up existing records first.

@@ -1,0 +1,9 @@
+name = "gemstone-market-research"
+main = "src/index.mjs"
+compatibility_date = "2026-01-01"
+[triggers]
+crons = ["0 * * * *"]
+[[d1_databases]]
+binding = "DB"
+database_name = "gemstone-market"
+database_id = "REPLACE_WITH_D1_ID"
