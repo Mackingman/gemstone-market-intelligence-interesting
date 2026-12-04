@@ -1,9 +1,5 @@
-name = "gemstone-market-research"
-main = "src/index.mjs"
+name = "gemstone-market-intelligence-interesting"
 compatibility_date = "2026-01-01"
-[triggers]
-crons = ["0 * * * *"]
-[[d1_databases]]
-binding = "DB"
-database_name = "gemstone-market"
-database_id = "REPLACE_WITH_D1_ID"
+
+[assets]
+directory = "."
